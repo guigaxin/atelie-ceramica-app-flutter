@@ -1,24 +1,36 @@
-# Ateliê de Cerâmica - App Flutter
+# Ateliê de Cerâmica - Aplicativo Flutter
 
-Aplicativo Flutter desenvolvido para gerenciamento local de registros de peças de cerâmica na disciplina CMP2304 - Tecnologia de Construção de Software I.
+Aplicativo desenvolvido em Flutter e Dart para gerenciar localmente registros de peças em um ateliê de cerâmica, utilizando armazenamento em memória com `StatefulWidget` e `setState`.
 
-## Funcionalidades
+---
 
-- Listagem de peças em memória exibindo Objeto como título e Argila e Cor como informações complementares
-- Cadastro de novos registros em formulário dedicado
-- Edição de registros existentes sem duplicação
-- Exclusão de registros com caixa de confirmação
-- Validação de campos obrigatórios contra entradas vazias ou apenas espaços
+## O que você precisa ter instalado
 
-## Estrutura do Projeto
+Para rodar o projeto localmente:
 
-- `lib/main.dart`: Código-fonte principal da aplicação (telas, gerenciamento de estado com `StatefulWidget` e navegação)
-- `pubspec.yaml`: Configuração e dependências do projeto Flutter
-- `test/widget_test.dart`: Testes de widget do aplicativo
+- Flutter SDK (versão 3.11 ou superior)
+- Git
+- Visual Studio Code ou Android Studio (com as extensões Flutter e Dart)
+- Google Chrome, Microsoft Edge ou um emulador Android/iOS para executar a interface
 
-## Como Executar
+---
 
-1. Certifique-se de ter o SDK do Flutter instalado.
-2. Na pasta raiz do projeto, baixe as dependências:
-   ```bash
-   flutter pub get
+## Como rodar o Projeto
+
+1. Clone o repositório:
+```bash
+git clone [https://github.com/guigaxin/atelie-ceramica-app-flutter.git](https://github.com/guigaxin/atelie-ceramica-app-flutter.git)
+```
+
+2. Entre na pasta do projeto:
+```bash
+cd atelie-ceramica-app-flutter
+```
+3. Baixe as dependências:
+```bash
+flutter pub get
+```
+4. Execute o aplicativo:
+```bash
+flutter run
+```
