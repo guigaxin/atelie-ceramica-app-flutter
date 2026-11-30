@@ -19,22 +19,26 @@ Para rodar o projeto localmente:
 
 1. Clone o repositório:
 ```bash
-1. Clone o repositório:
-git clone [https://github.com/guigaxin/atelie-ceramica-app-flutter.git]
+git clone (https://github.com/guigaxin/atelie-ceramica-app-flutter.git)
 ```
 
 2. Entre na pasta do projeto:
 ```bash
 cd atelie-ceramica-app-flutter
 ```
+
 3. Baixe as dependências:
 ```bash
 flutter pub get
 ```
+
 4. Execute o aplicativo:
 ```bash
 flutter run
 ```
+
+---
+
 ## Funcionalidades do Aplicativo
 
 A aplicação trabalha com uma lista em memória e navegação entre duas telas (`TelaPrincipal` e `TelaFormulario`).
@@ -46,3 +50,25 @@ A aplicação trabalha com uma lista em memória e navegação entre duas telas 
 | 3. Edição | Alteração de registro | Tocar em um item abre o formulário preenchido e atualiza os dados sem criar duplicata na lista |
 | 4. Exclusão | Remoção de registro | Ícone de lixeira remove o item selecionado da lista após confirmação |
 | 5. Validação | Verificação de campos | Impede o salvamento de campos vazios ou contendo apenas espaços, atualizando a lista imediatamente |
+
+---
+
+## Exemplo de registro
+
+Registro inicial carregado automaticamente ao abrir o aplicativo para teste:
+
+```json
+{
+  "objeto": "Vaso",
+  "argila": "Branca",
+  "cor": "Azul"
+}
+```
+
+---
+
+## Estrutura do Projeto
+
+- `lib/main.dart`: Telas da aplicação, navegação e gerenciamento de estado em memória.
+- `pubspec.yaml`: Configurações e dependências do projeto Flutter.
+- `test/widget_test.dart`: Testes automatizados de widget da tela principal.
