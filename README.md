@@ -20,7 +20,6 @@ Para rodar o projeto localmente:
 1. Clone o repositório:
 ```bash
 1. Clone o repositório:
-```bash
 git clone [https://github.com/guigaxin/atelie-ceramica-app-flutter.git](https://github.com/guigaxin/atelie-ceramica-app-flutter.git)
 ```
 
