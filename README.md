@@ -34,3 +34,14 @@ flutter pub get
 ```bash
 flutter run
 ```
+## Funcionalidades do Aplicativo
+
+A aplicação trabalha com uma lista em memória e navegação entre duas telas (`TelaPrincipal` e `TelaFormulario`).
+
+| Requisito | Operação | Comportamento |
+|---|---|---|
+| 1. Listagem | Exibição em lista | Apresenta os registros em memória mostrando **Objeto** como título e **Argila** e **Cor** como subtítulo |
+| 2. Cadastro | Novo registro | Botão **Novo** abre o formulário em branco com os três campos obrigatórios para salvar uma nova peça |
+| 3. Edição | Alteração de registro | Tocar em um item abre o formulário preenchido e atualiza os dados sem criar duplicata na lista |
+| 4. Exclusão | Remoção de registro | Ícone de lixeira remove o item selecionado da lista após confirmação |
+| 5. Validação | Verificação de campos | Impede o salvamento de campos vazios ou contendo apenas espaços, atualizando a lista imediatamente |
